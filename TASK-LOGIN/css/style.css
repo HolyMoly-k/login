@@ -1,0 +1,139 @@
+@import 'container.css';
+
+body {
+    background-color: rgb(228,93,68);
+}
+
+.login-wrapper {
+    background-color: rgb(230,228,228);
+    width: 400px;
+    padding: 20px;
+    margin-top: 70px;
+    padding-top: 40px;
+}
+
+.image {
+    position: absolute;
+    z-index: 10;
+    left: 50%;
+    transform: translate(-50%, +10%);
+    border: 5px solid rgb(70,77,85);
+    border-radius: 50%;
+}
+
+.login-title {
+    text-align: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.form input {
+    width: 300px;
+    border: none;
+    padding: 13px;
+}
+
+.form input::placeholder {
+    text-align: center;
+    color: rgb(203,198,198);
+    font-weight: 700;
+    font-size: 110%;
+}
+
+.submit-button {
+    width: 300px;
+    height: 45px;
+    border: none;
+    color: white;
+    font-weight: 700;
+    background-color: rgb(50,167,90);
+    position: relative;
+}
+
+.submit-button:hover{
+    cursor: pointer;
+    background-color: rgb(9,117,46);
+}
+
+.submit-button:hover + .shadow{
+    cursor: pointer;
+    background-color: rgb(6, 75, 29);
+}
+
+.shadow {
+    position: absolute;
+    background-color: rgb(9,117,46);
+    width: 300px;
+    height: 5px;
+    z-index: 212;
+}
+
+.forgot-password {
+    display: flex;
+    text-decoration: none;
+    color: rgb(228,93,68);
+    font-weight: 600;
+    justify-content: center;
+    margin-top: 27px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.title {
+    color: white;
+    font-weight: 400;
+}
+
+.social-list a {
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+}
+
+.social-list img {
+    margin-right: 10px;
+}
+
+.facebook a{
+    display: flex;
+    background-color: rgb(58,91,160);
+    padding: 15px 40px;
+    width: 230px;
+}
+
+.facebook a:hover {
+    background-color: rgb(39, 70, 138);
+}
+
+.twitter a{
+    display: flex;
+    background-color: rgb(28,183,235);
+    padding: 15px 40px;
+    width: 230px;
+    justify-content: center;
+    align-items: center;
+}
+
+.twitter a:hover {
+    background-color: rgb(18, 157, 204);
+}
+
+.social-list {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.social-list li {
+    box-shadow: 0 0 4px black;
+}
+
+

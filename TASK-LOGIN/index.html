@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css" 
+    integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<body>
+    <section class="login">
+        <div class="container">
+            <a href="#"><img class="image" src="./img/user.png" alt="user.png" width="100" height="100"></a>
+            <div class="login-wrapper">
+                <h1 class="login-title">Member Login</h1>
+                <form action="" class="form">
+                    <div class="username-wrapper">
+                        <label for="username"></label>
+                        <input type="text" name="username" id="username" placeholder="Username" minlength="3" maxlength="10">
+                    </div>
+                    <div class="password-wrapper">
+                        <label for="password"></label>
+                        <input type="password" name="password" id="password" placeholder="Password" minlength="8" maxlength="15">
+                    </div>
+                    <div class="button-wrapper">
+                        <button type="submit" class="submit-button">Login</button>
+                        <div class="shadow"></div>
+                    </div>
+                </form>
+                <a href="#" class="forgot-password">Forgot password?</a>
+            </div>
+            <h2 class="title">... or login with: </h2>
+            <ul class="social-list">
+                <li class="facebook"><a href="https://www.facebook.com/?locale=ru_RU" target="_blank"><img src="./img/facebook.png" alt="#" width="25" height="25"><span>Facebook</span></a></li>
+                <li class="twitter"><a href="https://x.com/?lang=ru" target="_blank"><img src="./img/twitter.png" alt="#" width="25" height="25">Twitter</a></li>
+            </ul>
+        </div>
+    </section>
+</body>
+</html>
